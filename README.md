@@ -47,7 +47,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Merkle Science](https://www.merklescience.com/)** | Blockchain analytics and compliance provider. | ~$20,000/year estimated minimum | Demo access only (no free trial) | ~$100M Valuation |
 | **[Notabene](https://notabene.id/)** | Specialized Travel Rule compliance platform for VASP data exchange. | Sunrise plan starts at $0/mo | Free forever up to $10,000 USD outgoing monthly | ~$50M Valuation |
 | **[Scorechain](https://www.scorechain.com/)** | Blockchain analytics and compliance provider. | ~$500/mo estimated minimum | Free Sanctions API (100 req/hr) & 5 free AI reports | ~$15M Valuation |
-| **[secuveri](https://secuveri.com)** | Swiss identity verification and KYC/AML API usable for crypto onboarding: ID document checks with NFC chip reading, selfie liveness and face match, and sanctions/PEP screening; EU hosting (Vienna). | CHF 0.89 per ID check; CHF 1.19 per KYC + AML check (pay per use) | 50 free verifications every month, free sandbox | Early stage (Swiss GmbH, founded 2026) |
+| **[secuveri](https://secuveri.com)** | Swiss identity verification and KYC/AML API usable for crypto onboarding: ID document checks with NFC chip reading, selfie liveness and face match, and sanctions/PEP screening; data hosted in Switzerland. | CHF 0.89 per ID check; CHF 1.19 per KYC + AML check (pay per use) | 50 free verifications every month, free sandbox | Early stage (Swiss GmbH, founded 2026) |
 
 
 ## 💻 Open-Source GitHub Projects
